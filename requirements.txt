@@ -1,4 +1,6 @@
-
 fastapi
 uvicorn[standard]
 python-multipart
+opencv-python-headless
+scenedetect[opencv]
+numpy
